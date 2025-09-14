@@ -1,0 +1,63 @@
+name: go_run
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.1+2
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  async: ^2.13.0
+  connectivity_plus: ^6.1.4
+  crypto: ^3.0.6
+  device_info_plus: ^11.5.0
+  dropdown_button2: ^2.3.9
+  email_otp: ^3.0.2
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^19.4.0
+  flutter_secure_storage: ^9.2.4
+  flutter_tts: ^4.2.3
+  geolocator: ^14.0.2
+  get: ^4.7.2
+  http: ^1.5.0
+  in_app_purchase: ^3.2.3
+  intl: ^0.20.2
+  path: ^1.9.1
+  percent_indicator: ^4.2.5
+  shared_preferences: ^2.5.3
+  sqflite: ^2.4.2
+  supabase_flutter: ^2.9.1
+  timezone: ^0.10.1
+  url_launcher: ^6.3.2
+  uuid: ^4.5.1
+  vibration: ^3.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  flutter_launcher_icons: "^0.14.4"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/icons.png"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+  
+  fonts:
+    - family: DS-DIGI
+      fonts:
+        - asset: assets/fonts/DS-DIGI.TTF
+        - asset: assets/fonts/DS-DIGIB.TTF
+        - asset: assets/fonts/DS-DIGII.TTF
+        - asset: assets/fonts/DS-DIGIT.TTF
+          weight: 700
